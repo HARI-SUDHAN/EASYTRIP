@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE-edge">
-    <meta name="viewport" content="width-device-width", initaial-scale="1.0">
+    <meta name="viewport" content="width=device-width", initial-scale="1.0">
     <title>EasyTrip.com</title>
 
     <!-- font awesome cdn link -->
@@ -21,7 +21,7 @@
 
     <a href="#" class="logo"><span><i class="fa-solid fa-plane"></i></span> Easy<span>Trip</span></a>
 
-    <div class="bar">
+    <button id="menu-bar" class="hamburger" aria-label="Open menu" aria-expanded="false">☰</button><nav class="bar navbar" id="navDrawer">
         <a href="#home">Home</a>
         <a href="#about">About Us</a>
         <a href="#packages">Packages</a>
@@ -409,5 +409,5 @@
 
 <script src="script.js"></script>
 
-</body>
+<script>var mb=document.getElementById('menu-bar'),nd=document.getElementById('navDrawer');if(mb&&nd){mb.addEventListener('click',function(){nd.classList.toggle('active');mb.setAttribute('aria-expanded',nd.classList.contains('active'))});nd.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nd.classList.remove('active')})})}</script></body>
 </html>
