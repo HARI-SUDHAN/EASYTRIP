@@ -555,3 +555,5 @@ header{position:fixed!important;top:0;left:0;right:0;z-index:1000}
 }}
 header{position:fixed!important;top:0;left:0;right:0;z-index:1000;background:#fff}
 @media(max-width:768px){body{padding-top:64px!important}header{height:60px!important;padding:10px 14px!important;display:flex!important;align-items:center;justify-content:space-between;gap:8px;flex-wrap:nowrap!important}.logo{font-size:20px!important;white-space:nowrap}#menu-bar{display:block!important;font-size:26px;min-width:44px;min-height:44px;text-align:center}.btn,header .btn{padding:7px 12px!important;font-size:13px!important;min-height:38px!important;white-space:nowrap}header .navbar{position:absolute!important;top:60px;left:0;right:0;background:#fff;flex-direction:column!important;padding:10px 16px;clip-path:polygon(0 0,100% 0,100% 0,0 0)!important}header .navbar.active{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)!important}header .navbar a{display:block;padding:12px 8px!important;font-size:16px!important}}
+
+@media(max-width:768px){header>a:not(.logo):not(.btn){display:none!important}header .btn{font-size:12px!important;padding:6px 10px!important;border-radius:20px}}
